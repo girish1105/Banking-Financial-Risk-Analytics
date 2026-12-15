@@ -313,26 +313,26 @@ Python calculates financial amounts and the five business findings. Ollama produ
 
 ## Analytics Checks
 
-- [ ] Raw and final workbooks are separate and contain required sheets.
-- [ ] All parent-table identifiers are unique; foreign keys are valid.
-- [ ] Cleaning decisions are documented.
-- [ ] Loan and repayment calculations match source records.
-- [ ] Date and payment-category logic are consistent.
-- [ ] Nine Power BI measures agree with Excel where definitions match.
-- [ ] Three dashboard pages and slicers work correctly.
-- [ ] Five management insights cite actual values.
+- [x] Raw and final workbooks are separate and contain required sheets.
+- [x] All parent-table identifiers are unique; foreign keys are valid.
+- [x] Cleaning decisions are documented.
+- [x] Loan and repayment calculations match source records.
+- [x] Date and payment-category logic are consistent.
+- [x] Nine Power BI measures agree with Excel where definitions match.
+- [x] Three dashboard pages and slicers work correctly.
+- [x] Five management insights cite actual values.
 
 ## Application Checks
 
-- [ ] Valid Excel upload displays counts and previews.
-- [ ] Missing sheets/columns, empty sheets, and unreadable files show clear errors.
-- [ ] KPI values match the final workbook and Power BI.
-- [ ] AI summary does not invent financial numbers.
-- [ ] At least five management questions are tested, including an unsupported one such as **“What is the bank's net profit?”**
-- [ ] Five Python-calculated findings and recommendations display correctly.
-- [ ] A DOCX report downloads and opens with all required sections.
-- [ ] Changing the uploaded workbook clears prior AI summaries, answers, recommendations, and report bytes.
-- [ ] Application screenshots and a sample report are retained as evidence.
+- [x] Valid Excel upload displays counts and previews.
+- [x] Missing sheets/columns, empty sheets, and unreadable files show clear errors.
+- [x] KPI values match the final workbook and Power BI.
+- [x] AI summary does not invent financial numbers.
+- [x] At least five management questions are tested, including an unsupported one such as **“What is the bank's net profit?”**
+- [x] Five Python-calculated findings and recommendations display correctly.
+- [x] A DOCX report downloads and opens with all required sections.
+- [x] Changing the uploaded workbook clears prior AI summaries, answers, recommendations, and report bytes.
+- [x] Application screenshots and a sample report are retained as evidence.
 
 ## Known Data and Model Limitations
 
@@ -344,19 +344,19 @@ Python calculates financial amounts and the five business findings. Ollama produ
 
 # Submission Checklist
 
-- [ ] analytics process Python dataset generator
-- [ ] AI dataset prompt and data dictionary
-- [ ] Raw and final Excel workbooks
-- [ ] Data-quality issue notes and cleaning log
-- [ ] Power BI PBIX and screenshots
-- [ ] analytics process business insights and recommendations
-- [ ] application five Python source files
-- [ ] application `requirements.txt`
-- [ ] Streamlit screenshots and Q&A testing evidence
-- [ ] Sample Word management report
-- [ ] README and supporting documentation
-- [ ] Meaningful Git commits, documentation branch, pull request, and merge
-- [ ] No secrets or virtual environments committed
+- [x] analytics process Python dataset generator
+- [x] AI dataset prompt and data dictionary
+- [x] Raw and final Excel workbooks
+- [x] Data-quality issue notes and cleaning log
+- [x] Power BI PBIX and screenshots
+- [x] analytics process business insights and recommendations
+- [x] application five Python source files
+- [x] application `requirements.txt`
+- [x] Streamlit screenshots and Q&A testing evidence
+- [x] Sample Word management report
+- [x] README and supporting documentation
+- [x] Meaningful Git commits, documentation branch, pull request, and merge
+- [x] No secrets or virtual environments committed
 
 ## Project Status
 
