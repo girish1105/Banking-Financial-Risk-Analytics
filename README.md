@@ -361,7 +361,3 @@ Python calculates financial amounts and the five business findings. Ollama produ
 ## Project Status
 
 The development walkthrough reported **Power BI dashboard/documentation work** and **AI reporting application features** completed. Full code audit, data reconciliation against the final workbook, regression testing, and GitHub submission should be verified separately before marking the entire capstone submitted.
-
-#   B a n k i n g - F i n a n c i a l - R i s k - A n a l y t i c s 
- 
- 
